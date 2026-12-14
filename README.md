@@ -2,9 +2,9 @@
 
 영상에서 섬광과 반복 무늬를 찾고, 보정본을 같은 모델로 다시 검사합니다. 플레이어는 재검사를 통과한 보정본만 표시합니다.
 
-**2026.12.15** · [Windows 실행 ZIP](https://github.com/lumi-vision/lumi-lab-kim-gwanuk/releases/download/sandbox-2026-12-15/LUMI-Windows-x64-2026-12-15.zip) · [SHA-256](SHA256SUMS) · [소스 중심으로 보기](https://github.com/lumi-vision/lumi-lab-kim-gwanuk/tree/code-review) · [이전 기록](https://github.com/lumi-vision/lumi-lab-kim-gwanuk/tree/e0d89d1f051363cb9764d75df8883c57ee7e0e3f)
+**2026.12.15** · [Windows 실행 ZIP](https://github.com/lumi-vision/lumi-lab-kim-gwanuk/releases/download/portable-2026-12-15/LUMI-Windows-x64-2026-12-15.zip) · [SHA-256](SHA256SUMS) · [소스 중심으로 보기](https://github.com/lumi-vision/lumi-lab-kim-gwanuk/tree/code-review) · [이전 기록](https://github.com/lumi-vision/lumi-lab-kim-gwanuk/tree/e0d89d1f051363cb9764d75df8883c57ee7e0e3f)
 
-Windows 실행 ZIP에는 플레이어와 Python, FFmpeg 등 CPU 실행 환경이 들어 있습니다. `sandbox`는 이 포터블 패키지의 소스와 빌드 구성을 보관하는 브랜치입니다. 공개용 ZIP에서는 유료 중계 인증 파일과 로컬 논문 검색 색인을 제외해 온라인 장면 설명과 문헌 검색이 제한됩니다.
+Windows 실행 ZIP에는 플레이어와 Python, FFmpeg 등 CPU 실행 환경이 들어 있습니다. 공개용 ZIP에서는 유료 중계 인증 파일과 로컬 논문 검색 색인을 제외해 온라인 장면 설명과 문헌 검색이 제한됩니다.
 
 ## 코드 구성
 
